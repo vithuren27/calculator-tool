@@ -1,4 +1,4 @@
-# Clear Numbers: a niche calculator site
+# Calculator Tool
 
 A fast, search-friendly website of money calculators that earns from ads and affiliate links. It ships with three calculators:
 
